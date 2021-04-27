@@ -25,7 +25,8 @@
 |-------------|-----------|-----------------------------|
 | id          | int       | primary key, auto-increment |
 | title       | string    | not null                    |
-| photo_url   | string     |                             |
+| description | string    |                             |
+| photo_url   | string    | not null                    |
 | user_id     | int       | foreign key, auto-increment |
 | created_at  | datetime  | not null                    |
 | updated_at  | datetime  | not null                    |
