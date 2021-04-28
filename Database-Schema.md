@@ -10,8 +10,8 @@
 | id              | int       | primary key, auto-increment |
 | first_name      | string    | not null                    |
 | last_name       | string    | not null                    |
-| username        | string    | not null, unique, indexed            |
-| email           | string    | not null, unique, indexed            |
+| username        | string    | not null, unique, indexed   |
+| email           | string    | not null, unique, indexed   |
 | hashed_password | string    | not null                    |
 | created_at      | datetime  | not null                    |
 | updated_at      | datetime  | not null                    |
@@ -25,8 +25,10 @@
 |-------------|-----------|-----------------------------|
 | id          | int       | primary key, auto-increment |
 | title       | string    | not null                    |
+| category    | string    | not null                    |
 | description | string    |                             |
-| photo_url   | string    | not null                    |
+| photoUrl    | string    | not null                    |
+| authorCredited| string    | not null                    |
 | user_id     | int       | foreign key, auto-increment |
 | created_at  | datetime  | not null                    |
 | updated_at  | datetime  | not null                    |
